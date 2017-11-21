@@ -9,7 +9,5 @@ Si la page n'est plus disponible voici un résumé.
 
 J'ai un chiffrement, Playfair.
 Comment ça marche playfair ?
-et bien voilà:
-|-----------------------|
-|
-|
+et bien voilà un liens vers un Tuto Word.
+"liens"
